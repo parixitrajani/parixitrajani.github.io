@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parixit Rajani | Cybersecurity Portfolio</title>
+<meta name="description" content="Parixit Rajani, M.Sc. Cyber Security student focused on SOC, Digital Forensics and Incident Response.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1d45;--navy2:#102a5c;--green:#34d986;--dgreen:#0f7a47;--light:#f2fbf6;--text:#0b1d45;--muted:#55627a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);line-height:1.65;background:#fff}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;border-bottom:1px solid #ffffff14}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.2rem;color:var(--green)}
+.links{display:flex;gap:24px;font-size:.9rem;font-weight:500;flex-wrap:wrap}
+.links a:hover{color:var(--green)}
+.btn{display:inline-block;padding:11px 24px;border:2px solid var(--green);border-radius:6px;font-weight:600;font-size:.9rem;color:var(--green);transition:.2s}
+.btn:hover,.btn.solid{background:var(--green);color:var(--navy)}
+.btn.solid:hover{filter:brightness(1.08)}
+.hero{background:radial-gradient(circle at 80% 30%,#17386f,var(--navy) 60%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;min-height:600px;padding-top:50px;padding-bottom:50px}
+.badge{display:inline-block;border:1px solid #34d98666;color:var(--green);padding:5px 14px;border-radius:30px;font-size:.8rem;margin-bottom:20px}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;color:var(--green);text-transform:uppercase}
+.role{letter-spacing:.2em;text-transform:uppercase;margin:14px 0 22px;font-weight:500}
+.hero p.intro{color:#c8d3ea;max-width:540px;margin-bottom:28px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.social{margin-top:26px;display:flex;gap:22px;font-size:.9rem;color:#c8d3ea}
+.social a:hover{color:var(--green)}
+.photo { position: relative;width: 320px;height: 320px;max-width: 100%;margin: auto;border-radius: 50%;overflow: hidden;border: 4px solid var(--green);background: var(--navy2);
+    box-shadow: 0 15px 40px #0007;}
+.photo img {position: absolute;inset: 0;width: 100%;height: 100%;object-fit: cover;border-radius: 50%;}
+.photo span {display: none;}section{padding:80px 0;scroll-margin-top:60px}
+section.alt{background:var(--light)}
+h2{font-size:1.9rem;text-align:center;text-transform:uppercase}
+.sub{text-align:center;color:var(--muted);margin:8px auto 44px;max-width:620px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:#fff;border:1px solid #e1ece7;border-radius:12px;padding:26px;box-shadow:0 8px 24px #0b1d450d;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--green)}
+.card h3{font-size:1.1rem;margin-bottom:8px;line-height:1.4}
+.card p{color:var(--muted);font-size:.93rem}
+.meta{color:var(--dgreen);font-size:.78rem;font-weight:700;text-transform:uppercase;margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{background:#e5f8ee;color:var(--dgreen);padding:4px 11px;border-radius:5px;font-size:.78rem;font-weight:600}
+.more{display:inline-block;margin-top:18px;font-weight:700;color:var(--dgreen);font-size:.9rem}
+.about{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.about h2{text-align:left;margin-bottom:16px}
+.about p{color:var(--muted)}
+.label{font-size:.95rem;margin-top:22px}
+.label+.tags{margin-top:8px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--navy);color:#fff;border-radius:12px;padding:22px;text-align:center;font-size:.8rem}
+.stat b{display:block;font-size:2rem;color:var(--green)}
+.timeline{max-width:760px;margin:auto;border-left:3px solid var(--green);padding-left:28px;display:grid;gap:20px}
+footer{background:var(--navy);color:#c8d3ea;text-align:center;padding:34px 20px;font-size:.9rem}
+footer .social{justify-content:center;margin:0 0 10px}
+@media(max-width:780px){.hero .wrap,.about{grid-template-columns:1fr}.links{order:3;width:100%;gap:16px;font-size:.82rem}header{position:static}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+
+    <a href="#home" class="logo"></a>
+
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+    </div>
+
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <div class="badge">● Open for Internship Opportunities</div>
+      <h1>Parixit Rajani</h1>
+      <div class="role">Cybersecurity Student</div>
+      <p class="intro">Cybersecurity postgraduate focused on SOC, DFIR, Threat Intelligence, and OT Security. I analyze digital evidence, phishing threats, and suspicious files to defend IT and OT environments.</p>
+      <div class="actions">
+        <a class="btn solid" href="#projects">View Projects</a>
+        <a class="btn" href="Parixit Rajani (Resume).pdf" download>Download Resume</a>
+      </div>
+      <div class="social">
+        <a href="https://github.com/parixitrajani" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/parixit-rajani/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+    <!-- YOUR PHOTO: save it as photo.jpg in the same folder as this file -->
+    <div class="photo">
+      <span>Add your photo<br>(photo.jpg)</span>
+      <img src="Parixit (Photo).jpeg" alt="Parixit Rajani" onerror="this.remove()">
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About Me</h2>
+      <p>I am a cybersecurity postgraduate student seeking an internship to apply and grow my skills in Digital Forensics, Threat Intelligence, Incident Response, and OT Security. I work with Windows, Linux, networking fundamentals, log and malware analysis, phishing investigation, forensic tools, and OT/IoT security systems..</p>
+      <h3 class="label">Location</h3>
+      <div class="tags"><span>Ahmedabad, Gujarat</span></div>
+      <h3 class="label">Soft Skills</h3>
+      <div class="tags"><span>Problem Solving</span><span>Analytical Thinking</span><span>Quick Learner</span><span>Communication</span><span>Teamwork</span><span>Time Management</span></div>
+      <h3 class="label">Languages Known</h3>
+      <div class="tags"><span>English</span><span>Hindi</span><span>Gujarati</span></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>8+</b>Projects</div>
+      <div class="stat"><b>6+</b>Core Tools</div>
+      <div class="stat"><b>2</b>Operating Systems</div>
+      <div class="stat"><b>3</b>Languages</div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <h2>Technical Skills</h2>
+    <p class="sub">Tools and technologies I work with.</p>
+    <div class="grid">
+      <div class="card"><h3>Digital Forensics</h3><div class="tags"><span>File System Analysis</span><span>Metadata Analysis</span><span>Evidence Collection</span></div></div>
+      <div class="card"><h3>Security Analysis</h3><div class="tags"><span>Malware Analysis</span><span>Phishing Analysis</span><span>Email Headers</span><span>Log Analysis</span></div></div>
+      <div class="card"><h3>Tools</h3><div class="tags"><span>Wireshark</span><span>Nmap</span><span>Burp Suite</span><span>Autopsy</span><span>ExifTool</span><span>VirusTotal</span></div></div>
+      <div class="card"><h3>OT / IoT Security</h3><div class="tags"><span>OT Security</span><span>IoT Security</span> <span> ESP32</span><span> Sensor</span></span></div></div>
+      <div class="card"><h3>Networking</h3><div class="tags"><span>TCP/IP</span><span>DNS</span><span>HTTP/HTTPS</span></div></div>
+      <div class="card"><h3>Operating Systems</h3><div class="tags"><span>Windows</span><span>Linux</span></div></div>
+    
+    
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Hands-on projects in DFIR, SOC, malware analysis, and OT security.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="meta">DFIR · April 2026</div><h3>Digital Forensics Analysis</h3>
+        <p>Analyzed digital evidence with Autopsy, examined file systems and recovered deleted files for investigation.</p>
+        <div class="tags"><span>Autopsy</span><span>File Recovery</span></div>
+        <a class="more" href="https://github.com/parixitrajani/Deleted-File-Recovery-and-Analysis-using-Autopsy" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <div class="meta">DFIR · April 2026</div><h3>Metadata Analysis</h3>
+        <p>Extracted and analyzed file metadata to identify timestamps, device information and other forensic evidence.</p>
+        <div class="tags"><span>ExifTool</span><span>Metadata</span></div>
+        <a class="more" href="https://github.com/parixitrajani/Image_Metadata_Investigation_DFIR-Exittool-" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <div class="meta">SOC · March 2026</div><h3>Email Header &amp; Phishing Analysis</h3>
+        <p>Investigated email headers, sender information, authentication records and suspicious links.</p>
+        <div class="tags"><span>Phishing</span><span>Email Headers</span></div>
+        <a class="more" href="https://github.com/parixitrajani/Phishing-Email-Analysis" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card">
+        <div class="meta">Malware · February 2026</div><h3>Malware Analysis</h3>
+        <p>Performed static analysis to identify suspicious files, indicators of compromise and potential threats.</p>
+        <div class="tags"><span>PEStudio</span><span>IOCs</span></div>
+        <a class="more" href="https://github.com/parixitrajani/Malware-Analysis-" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+    
+<article class="card">
+    <div class="meta">OT Security · Smart Agriculture - December 2026</div>
+
+    <h3>Secure Agro-Bot – Precision Seeding System</h3>
+
+    <p>
+        Built a simulated smart seed dispensing system using
+        ESP32, MQTT and a real-time Python/Streamlit HMI dashboard.
+        Implemented tampering detection, fail-safe speed interlock
+        and emergency stop functionality.
+    </p>
+
+    <div class="tags">
+        <span>ESP32</span>
+        <span>MQTT</span>
+        <span>Python</span>
+        <span>Streamlit</span>
+        <span>OT Security</span>
+    </div>
+
+    <a class="more"
+       href="https://lnkd.in/p/dxTqJjuv"
+       target="_blank">
+       View Project →
+    </a>
+</article>
+    <article class="card">
+    <div class="meta">Embedded Systems · Arduino - November 2026</div>
+
+    <h3>Arduino-Based Traffic Light System </h3>
+
+    <p>
+        Developed an Arduino-based traffic light system
+        using LEDs and LCD displays. Implemented traffic
+        signal control and timing for cars and buses.
+    </p>
+
+    <div class="tags">
+        <span>Arduino Uno</span>
+        <span>C++</span>
+        <span>LED</span>
+        <span>LCD</span>
+        <span>Embedded Systems</span>
+    </div>
+
+    <a class="more"
+       href="https://lnkd.in/p/d74A6udk"
+       target="_blank">
+       View Project →
+    </a>
+    </article>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="alt">
+  <div class="wrap">
+    <h2>Education</h2>
+    <p class="sub">My academic path.</p>
+    <div class="timeline">
+      <div class="card"><div class="meta">2025 – Present</div><h3>M.Sc. in Cyber Security</h3><p>Focus on digital forensics, malware analysis and OT/IoT security.</p></div>
+      <div class="card"><div class="meta">2022 – 2025</div><h3>Bachelor of Computer Applications (BCA)</h3><p>Dr. Subhash University, Junagadh · CGPA 6.91/10</p></div>
+      <div class="card"><div class="meta">2020 – 2022</div><h3>Higher Secondary Certificate (HSC)</h3><p>GSEB · 65.14%</p></div>
+      <div class="card"><div class="meta">2019 – 2020</div><h3>Secondary School Certificate (SSC)</h3><p>GSEB · 77.47%</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="social">
+    <a href="https://github.com/parixitrajani" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/parixit-rajani/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  © 2026 Parixit Rajani
+</footer>
+</body>
+</html>
